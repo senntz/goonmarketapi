@@ -16,8 +16,8 @@ class RegistrasiController extends RestfulController
             'email'    => $request->getVar('email'),
             'password' => password_hash($request->getVar('password'), PASSWORD_DEFAULT)];
 
-    $model = new MRegistrasi();
-    $model->save($data);
-    return $this->responseHasil(200, true, "Registrasi Berhasil");
+        $model = new MRegistrasi();
+        $model->save($data);
+        return $this->responseHasil(200, true, "Registrasi Berhasil");
     }
 }

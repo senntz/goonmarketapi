@@ -5,7 +5,7 @@ namespace App\Controllers;
 use App\Models\MInventaris;
 use Config\Services;
 
-class ProdukController extends RestfulController
+class InventarisController extends RestfulController
 {
     
     public function create()
